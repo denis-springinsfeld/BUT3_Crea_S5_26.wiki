@@ -53,8 +53,8 @@ npm run dev
 
 <!-- Tips -->
 
-[!Tips]
-
+> [!Tips]
+>
 > ```bash
 > # Creation d'un projet vite react dans le dossier courant
 > npm create vite@latest .
