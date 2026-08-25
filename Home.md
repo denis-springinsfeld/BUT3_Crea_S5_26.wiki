@@ -21,6 +21,7 @@ Dans le **modèle MVC** (modèle-vue-contrôleur), elle correspond à l’aspect
 Il est souvent appelé framework, mais il s’agit en fait d’une bibliothèque, car il ne fournit pas d’outils pour gérer les autres aspects d’une application, tels que le routage, la gestion des formulaires, etc.
 
 --
+
 React reposent sur le modèle de **composition**. C'est-à-dire que le rendu de l'application est formé à partir de plusieurs **composants**.
 
 Ces composants sont des **morceaux de code autonomes** qui décrivent une partie de l'interface utilisateur.
