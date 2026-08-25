@@ -1,12 +1,10 @@
-## B\_ Basic setup
-
 [Installation React JS avec ViteJS](https://vite.dev/guide/#scaffolding-your-first-vite-project)
 
-### B_1/ Installation Basique ReactJS avec ViteJS
+## Installation Basique ReactJS avec ViteJS
 
-Création d'un répertoire `monProjet` que vous allez ouvrir dans votre éditeur de code (VSCode).
+- Création d'un répertoire `monProjet` que vous allez ouvrir dans votre éditeur de code (VSCode).
 
-Ouvrir un terminal dans ce répertoire et exécuter la commande suivante pour créer un projet React avec ViteJS :
+- Ouvrir un terminal dans ce répertoire et exécuter la commande suivante pour créer un projet React avec ViteJS :
 
 ```shell
 # Installation du projet Vite dans le dossier courant - choisir React JS
