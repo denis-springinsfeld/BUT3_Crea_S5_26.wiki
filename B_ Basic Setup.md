@@ -26,6 +26,8 @@ npm create vite@latest .
 │  Yes
 ```
 
+- Création d'un projet
+
 ```bash
 # Structure du projet :
 my-project/
@@ -44,10 +46,14 @@ my-project/
 └── vite.config.js
 ```
 
+- lancer le projet en mode développement :
+
 ```bash
 # Lancement du projet
 npm run dev
 ```
+
+`ViteJS` va lancer un serveur de développement et vous donner l'adresse locale pour visualiser votre projet dans le navigateur.
 
 <!-- Tips -->
 
