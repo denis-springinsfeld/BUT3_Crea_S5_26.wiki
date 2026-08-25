@@ -1,6 +1,6 @@
 ## React Js
 
-![](assets/react.svg)
+<img src="assets/react.svg" alt="React Logo" width="100" />
 
 Quels sont les avantages ?
 
