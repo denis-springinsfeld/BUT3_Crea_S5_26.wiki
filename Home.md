@@ -1,3 +1,3 @@
 # React JS
 
-[test](./test.md)
+[test](test)
