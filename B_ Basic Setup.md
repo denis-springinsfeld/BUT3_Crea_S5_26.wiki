@@ -53,7 +53,7 @@ npm run dev
 
 <!-- Tips -->
 
-> [!Tips]
+> [!Note]
 >
 > ```bash
 > # Creation d'un projet vite react dans le dossier courant
