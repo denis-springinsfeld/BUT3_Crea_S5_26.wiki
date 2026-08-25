@@ -53,17 +53,17 @@ npm run dev
 
 <!-- Tips -->
 
-#### Tips
+[!Tips]
 
-```bash
-# Creation d'un projet vite react dans le dossier courant
-npm create vite@latest .
-
-# ou Création d'un projet avec un nom spécifique
-npm create vite@latest mon-projet
-cd mon-projet
-
-# ou Création d'un projet vite react dans un nouveau dossier my-project avec le template react
-npm create vite@latest my-project -- --template react
-cd my-project
-```
+> ```bash
+> # Creation d'un projet vite react dans le dossier courant
+> npm create vite@latest .
+>
+> # ou Création d'un projet avec un nom spécifique
+> npm create vite@latest mon-projet
+> cd mon-projet
+>
+> # ou Création d'un projet vite react dans un nouveau dossier my-project avec le template react
+> npm create vite@latest my-project -- --template react
+> cd my-project
+> ```
