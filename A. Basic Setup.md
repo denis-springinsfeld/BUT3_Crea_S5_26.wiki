@@ -67,3 +67,38 @@ npm run dev
 > npm create vite@latest my-project -- --template react
 > cd my-project
 > ```
+
+---
+
+## Installation de Node.js
+
+> [!WARNING]
+> Pour installer `ViteJS`, il est nécessaire d'avoir installé `Node.js` sur votre **machine personnelle uniquement**.
+> Rendez-vous sur le site officiel de Node.js pour télécharger la version LTS (Long Term Support) : [https://nodejs.org](https://nodejs.org).
+> Cette installation est nécessaire pour exécuter les commandes `npm` (Node Package Manager) qui permettent de gérer les dépendances de votre projet.
+> Pour vérifier que Node.js est correctement installé, ouvrez un terminal et tapez les commandes suivantes :
+>
+> ```shell
+> # Vérifier la version de Node.js
+> node -v
+> # Vérifier la version de npm
+> npm -v
+> ```
+
+> [!TIP]
+> Quelques commandes utiles pour Node.js et npm :
+>
+> ```shell
+> # Installer un package localement dans le projet
+> npm install <nom_du_package>
+>
+> # Installer un package en tant que dépendance de développement
+> npm install -D <nom_du_package>
+>
+> # Mettre à jour un package
+> npm update <nom_du_package>
+>
+> # Désinstaller un package
+> npm uninstall <nom_du_package>
+>
+> ```
