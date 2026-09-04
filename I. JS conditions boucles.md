@@ -11,19 +11,19 @@ En plus de nous permettre de faire des listes de composants, le JSX nous permet 
 ### Instruction `if`
 
 ```jsx
-const ValidPasswordMsg = () => {
+function ValidPasswordMsg() {
   return <p>Valid password 🙂</p>;
-};
-const InvalidPasswordMsg = () => {
+}
+function InvalidPasswordMsg() {
   return <p>Invalid password 😕</p>;
-};
+}
 
-const Password = ({ value }) => {
+function Password({ value }) {
   if (value) {
     return <ValidPasswordMsg />;
   }
   return <InvalidPasswordMsg />;
-};
+}
 ```
 
 --
@@ -31,7 +31,7 @@ const Password = ({ value }) => {
 ### Condition ternaire
 
 ```jsx
-const Password = ({ value }) => {
+function Password ({ value }) {
   return <div>{value ? <ValidPasswordMsg /> : <InvalidPasswordMsg />}</div>;
 };
 ```
@@ -41,7 +41,7 @@ const Password = ({ value }) => {
 ### Opérateur `&&`
 
 ```jsx
-const Emoticon = ({ value }) => {
+function Emoticon = ({ value }) => {
   return <div>{value && <span>😃</span>}</div>;
 };
 ```
