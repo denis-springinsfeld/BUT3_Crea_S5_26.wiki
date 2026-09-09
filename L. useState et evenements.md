@@ -1,10 +1,8 @@
-Le **state** est une donnée interne à un composant qui peut changer au fil du temps. Contrairement aux props (passées par le parent, immuables), le state est géré par le composant lui-même et déclenche un nouveau rendu à chaque modification.
-
---
-
 ## `useState`
 
-`useState` est un **hook** React qui permet d'ajouter un state à un composant fonctionnel.
+Le **state** est une donnée interne à un composant qui peut changer au fil du temps. Contrairement aux props (passées par le parent, immuables), le state est géré par le composant lui-même et déclenche un nouveau rendu à chaque modification.
+
+`useState` est un **hook** React qui permet d'ajouter un **state** à un composant fonctionnel.
 
 ```jsx
 import { useState } from "react";
@@ -51,9 +49,11 @@ if (condition) {
 
 ---
 
-## `onClick`
+## Les événements `onClick`, `onChange`, etc.
 
 Les **événements** en React s'écrivent en camelCase (`onClick`, `onChange`) et reçoivent une **fonction** (pas un appel de fonction) comme valeur.
+
+
 
 --
 
@@ -94,6 +94,26 @@ function App() {
   return <button onClick={handleClick}>+1</button>;
 }
 ```
+
+--
+
+## Liste des événements principaux
+
+| Événement     | Déclenché quand...                          | Élément typique          |
+| ------------- | -------------------------------------------- | ------------------------- |
+| `onClick`     | Clic sur l'élément                           | `button`, `div`, `a`      |
+| `onChange`    | Valeur d'un champ modifiée                   | `input`, `select`, `textarea` |
+| `onInput`     | Saisie en cours (à chaque caractère)         | `input`, `textarea`       |
+| `onSubmit`    | Soumission d'un formulaire                   | `form`                     |
+| `onFocus`     | L'élément reçoit le focus                    | `input`, `button`          |
+| `onBlur`      | L'élément perd le focus                      | `input`, `button`          |
+| `onMouseEnter`| La souris entre dans la zone de l'élément    | `div`, `span`              |
+| `onMouseLeave`| La souris quitte la zone de l'élément        | `div`, `span`              |
+| `onKeyDown`   | Une touche du clavier est enfoncée           | `input`, `document`        |
+| `onKeyUp`     | Une touche du clavier est relâchée           | `input`, `document`        |
+
+> [!NOTE]
+> Tous les événements React sont en **camelCase** et reçoivent une **fonction**. Ils suivent les mêmes règles que `onClick` vu précédemment.
 
 --
 
