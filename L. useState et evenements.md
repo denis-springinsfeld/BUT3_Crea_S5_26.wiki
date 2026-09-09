@@ -126,6 +126,76 @@ function Form() {
 
 --
 
+## Remonter le state — communication enfant → parent
+
+Le state ne peut être modifié que par le composant qui le possède. Pour qu'un **enfant** (`Toggle`) fasse réagir son **parent**, le parent doit :
+
+1. Posséder le state (`checked`)
+2. Le passer en **props** à l'enfant
+3. Passer aussi une **fonction** en props, que l'enfant appelle pour signaler le changement
+
+### Version handler nommé
+
+```jsx
+// Composant enfant : ne possède pas le state, il le reçoit
+function Toggle({ checked, onToggle }) {
+  return (
+    <button onClick={onToggle}>{checked ? "✅ Activé" : "⬜ Désactivé"}</button>
+  );
+}
+
+// Composant parent : possède le state
+function App() {
+  const [checked, setChecked] = useState(false);
+
+  const handleToggle = () => {
+    setChecked(!checked);
+  };
+
+  return (
+    <div>
+      <Toggle checked={checked} onToggle={handleToggle} />
+      <p>État actuel : {checked ? "activé" : "désactivé"}</p>
+    </div>
+  );
+}
+
+export default App;
+```
+
+> [!NOTE]
+> `Toggle` ne connaît pas `useState` : il reçoit `checked` (la valeur) et `onToggle` (une fonction) via ses props. C'est le parent qui décide quoi faire quand l'enfant déclenche l'événement.
+
+> [!WARNING]
+> On ne passe jamais `setChecked` directement en props sous son propre nom : on l'enveloppe dans une fonction (`onToggle`) pour garder le composant enfant indépendant de l'implémentation du state du parent.
+
+### Version arrow function
+
+```jsx
+// Composant enfant : ne possède pas le state, il le reçoit
+function Toggle({ checked, onToggle }) {
+  return (
+    <button onClick={onToggle}>{checked ? "✅ Activé" : "⬜ Désactivé"}</button>
+  );
+}
+
+// Composant parent : possède le state
+function App() {
+  const [checked, setChecked] = useState(false);
+
+  return (
+    <div>
+      <Toggle checked={checked} onToggle={() => setChecked(!checked)} />
+      <p>État actuel : {checked ? "activé" : "désactivé"}</p>
+    </div>
+  );
+}
+
+export default App;
+```
+
+--
+
 ## Exercice 15
 
 Créer un composant `Counter` avec :
