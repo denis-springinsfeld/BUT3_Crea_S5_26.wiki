@@ -105,3 +105,7 @@ import logo from "./assets/images/icon-facebook.svg";
 > Si c'est juste une **image décorative statique** → `<img>`.
 
 ---
+
+[Heroicons](https://heroicons.com/)
+[Heroicons React](https://heroicons.dev)
+[React Icons](https://react-icons.github.io/react-icons/)
